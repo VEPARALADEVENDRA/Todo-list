@@ -1,0 +1,45 @@
+.taskInputContainer {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.task {
+  height: 50px;
+  font-size: 20px;
+  padding: 0 10px;
+  width: 80%;
+}
+
+.addButton {
+  width: 18%;
+  margin-left: 10px;
+}
+
+.taskContainer {
+  border: solid 1px var(--secondary);
+  border-radius: 12px;
+  width: 100%;
+  height: 62vh;
+  overflow-y: scroll;
+}
+
+.todoItem > .todo,
+.updateContainer {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px;
+  border-bottom: solid 1px var(--secondary);
+}
+
+.todoItem > .todo > p {
+  border-right: solid 2px var(--secondary);
+  padding-right: 5px;
+}
+
+.todoItem > .todo > div > button,
+.updateContainer button {
+  height: 25px;
+  padding: 1px 10px;
+}

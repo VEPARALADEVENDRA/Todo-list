@@ -1,0 +1,47 @@
+📝 React Todo App
+
+A simple and interactive Todo List application built with React + Vite.
+This project demonstrates the use of React components, state management, and event handling.
+
+
+
+
+🚀 Features
+
+➕ Add new tasks
+
+✏️ Edit existing tasks
+
+❌ Delete tasks
+
+📅 Shows date and time when tasks are added
+
+⚡ Built with Vite for fast development
+
+
+
+
+├── public/             # Public assets
+├── src/                # Source code
+│   ├── components/     # Reusable components
+│   ├── assets/         # Static files
+│   ├── App.jsx         # Main app component
+│   ├── main.jsx        # Entry point
+│   └── index.css       # Global styles
+├── package.json        # Project dependencies
+├── vite.config.js      # Vite configuration
+└── README.md           # Project documentation
+
+
+👨‍💻 Developer
+
+Veparala Devendra
+
+
+🤝 Contributing
+
+Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+
+📜 License
+
+This project is licensed under the MIT License.
